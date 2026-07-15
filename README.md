@@ -17,7 +17,8 @@ An investigation into the drivers of employee turnover using statistical analysi
 ## Skills Demonstrated
 - **Programming & Scripting**: Python
 - **Data Manipulation**: Pandas, NumPy
-- **Database Querying**: SQL
+- **Database Querying**: Advanced SQL (Common Table Expressions/CTEs, Window Functions like `SUM() OVER()`, `DENSE_RANK()`, Partition Averages)
 - **Data Visualization**: Matplotlib, Seaborn
-- **Statistical Analysis**: Hypothesis Testing (T-Tests), Correlation Analysis
-- **Machine Learning**: Logistic Regression, Classification Metrics (Precision, Recall, F1-Score)
+- **Statistical Analysis**: Hypothesis Testing (Two-sample Independent T-Tests), Correlation Analysis
+- **Machine Learning**: Logistic Regression, Feature Preprocessing (`StandardScaler`), Class Imbalance Management (`class_weight='balanced'`), Classification Metrics (Precision, Recall, F1-Score)
+

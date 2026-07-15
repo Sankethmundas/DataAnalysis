@@ -53,8 +53,10 @@ print(rfm['Customer_Level'].value_counts())
 plt.figure(figsize=(10,6))
 sns.scatterplot(x='Recency', y='MonetaryValue', hue='Customer_Level', data=rfm, palette='Set1')
 plt.title('Customer Segments: Recency vs Monetary Value')
-plt.savefig('rfm_analysis.png')
-print("Saved RFM visualization as rfm_analysis.png")
+save_dir = 'Ecommerce_Sales_Analytics' if os.path.exists('Ecommerce_Sales_Analytics') else '.'
 
-rfm.to_csv('customer_segments.csv')
-print("Saved data to customer_segments.csv")
+plt.savefig(os.path.join(save_dir, 'rfm_analysis.png'))
+print(f"Saved RFM visualization as {os.path.join(save_dir, 'rfm_analysis.png')}")
+
+rfm.to_csv(os.path.join(save_dir, 'customer_segments.csv'))
+print(f"Saved data to {os.path.join(save_dir, 'customer_segments.csv')}")

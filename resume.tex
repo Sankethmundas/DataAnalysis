@@ -1,0 +1,157 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{geometry}
+
+% Adjust margins
+\geometry{
+  letterpaper,
+  left=0.5in,
+  right=0.5in,
+  top=0.5in,
+  bottom=0.5in
+}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Use standard colors
+\definecolor{darkblue}{RGB}{0,0,0}
+
+% Section formatting
+\titleformat{\section}{
+  \nopagebreak\fontfamily{phv}\selectfont\bfseries\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeHeading}[4]{
+    \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{center}
+    {\fontfamily{phv}\selectfont\bfseries\Huge Sanketh Kumar} \\ \vspace{5pt}
+    \small \href{mailto:sankethmundas3@gmail.com}{sankethmundas3@gmail.com} \ | \ +91-8861367479 \ | \ \href{https://linkedin.com/in/sankethkumar14}{linkedin.com/in/sankethkumar14} \ | \ \href{https://github.com/Sankethmundas}{github.com/Sankethmundas}
+\end{center}
+
+%-----------PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+\vspace{4pt}
+\small{
+Computer Science and Engineering student with hands-on experience in data analysis, data cleaning, statistical modeling, and dashboard development. Skilled in Python (Pandas, NumPy, Scikit-learn, SciPy), SQL (CTEs, Window Functions), and data visualization (Seaborn, Matplotlib), with a strong record of turning raw datasets into actionable business insights. Completed Deloitte's Data Analytics Job Simulation (Forage). Seeking a Data Analyst role to apply analytical, problem-solving, and reporting skills.
+}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeHeading
+      {Dayananda Sagar University, Bangalore}{2023 -- 2027 (Expected)}
+      {Bachelor of Technology (B.Tech) -- Computer Science and Engineering}{CGPA: 7.52 / 10.0}
+  \resumeSubHeadingListEnd
+  \vspace{-2pt}
+  \hspace{9pt}\small{\textbf{Relevant Coursework:} Data Structures \& Algorithms, DBMS, Machine Learning, Statistics, OOP, Software Engineering}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages:} Python, SQL, JavaScript (ES6+), HTML5, CSS3, C \\
+     \textbf{Data Analysis \& Visualization:} Pandas, NumPy, Seaborn, Matplotlib, Chart.js, Excel, Statistics Fundamentals, Dashboard Development \\
+     \textbf{Databases \& Querying:} SQL (Common Table Expressions/CTEs, Window Functions, JOINs, Group By), MongoDB, In-Memory Data Stores \\
+     \textbf{Machine Learning / Statistics:} Scikit-learn, SciPy, Logistic Regression, Feature Preprocessing (StandardScaler), Class Weight Balancing, Hypothesis Testing (T-Tests), TF-IDF, SVD, RFM Segmentation \\
+     \textbf{Tools \& Platforms:} Git, GitHub, VS Code, Postman, AWS (Certified), Power BI \& Tableau (Familiar)
+    }}
+ \end{itemize}
+ \vspace{-10pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    \item
+      \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+        \textbf{\href{https://github.com/Sankethmundas/DataAnalysis/tree/main/Ecommerce_Sales_Analytics}{E-Commerce Sales \& Customer Segmentation Analytics}} $|$ \textit{Python, SQL (CTEs, Window Functions), Pandas, Seaborn} \\
+      \end{tabular*}\vspace{-5pt}
+      \resumeItemListStart
+        \resumeItem{Engineered an end-to-end data pipeline using Python (Pandas) to extract, clean, and preprocess a raw e-commerce dataset of 8,700+ transactions by handling missing values, standardizing datetime fields, and removing duplicates.}
+        \resumeItem{Developed advanced SQL queries employing \textbf{CTEs and Window Functions} (e.g., cumulative running totals, category ranking via \texttt{DENSE\_RANK()}) to extract key performance indicators (KPIs) for sales trends and monthly growth.}
+        \resumeItem{Implemented an RFM (Recency, Frequency, Monetary) segmentation model to categorize customers into actionable tiers (e.g., Champions, Loyal, At-Risk, Lost), defining targeted business strategy and retention guidelines.}
+        \resumeItem{Designed statistical visualizations using Seaborn and Matplotlib to clearly communicate customer segment distributions to non-technical stakeholders.}
+      \resumeItemListEnd
+
+    \item
+      \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+        \textbf{\href{https://github.com/Sankethmundas/DataAnalysis/tree/main/HR_Attrition_Analysis}{HR Employee Attrition \& Predictive Modeling}} $|$ \textit{Python, Scikit-Learn, SciPy, SQL} \\
+      \end{tabular*}\vspace{-5pt}
+      \resumeItemListStart
+        \resumeItem{Conducted Exploratory Data Analysis (EDA) on a 1,000-record HR dataset, building correlation heatmaps to identify relationships between employee satisfaction, monthly income, and attrition rates.}
+        \resumeItem{Performed statistical hypothesis testing (Independent T-Tests) using SciPy to scientifically determine the significance of salary differences between retained and departed employees ($p$-value analysis).}
+        \resumeItem{Trained and evaluated a Logistic Regression model using Scikit-Learn with \textbf{Feature Scaling (\texttt{StandardScaler})} and \textbf{Class Weight Balancing (\texttt{class\_weight='balanced'})} to address scale differences and class imbalances, achieving a 91\% recall rate for identifying at-risk employees.}
+        \resumeItem{Utilized SQL queries utilizing partition-level averages and rankings to calculate exact attrition percentages and flag employees paid below their department's average baseline.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+ \vspace{-3pt}
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbullet \ Data Analytics Job Simulation -- Deloitte (via Forage) \\
+     \textbullet \ AWS Academy Graduate -- Cloud Foundations (Amazon Web Services) \\
+     \textbullet \ MATLAB Onramp -- MathWorks Certified \\
+     \textbullet \ MATLAB Fundamentals -- MathWorks Certified \\
+     \textbullet \ MATLAB Image Processing -- MathWorks Certified
+    }}
+ \end{itemize}
+ \vspace{-10pt}
+
+%-----------ACHIEVEMENTS & ACTIVITIES-----------
+\section{Achievements \& Activities}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbullet \ Hackathon Participant -- Built TaskFlow, a full-stack project management dashboard, in 24 hours \\
+     \textbullet \ Active contributor on GitHub with 3+ fully documented, production-quality projects \\
+     \textbullet \ Completed 5 professional certifications across Data Analytics, AWS Cloud, and MATLAB during coursework
+    }}
+ \end{itemize}
+
+\end{document}

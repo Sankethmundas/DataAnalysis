@@ -23,8 +23,11 @@ def analyze_hr_data(file_path):
     plt.ylabel('Number of Employees')
     plt.xticks(rotation=45)
     plt.tight_layout()
-    plt.savefig('attrition_by_dept.png')
-    print("Saved plot: attrition_by_dept.png")
+    import os
+    save_dir = 'HR_Attrition_Analysis' if os.path.exists('HR_Attrition_Analysis') else '.'
+    
+    plt.savefig(os.path.join(save_dir, 'attrition_by_dept.png'))
+    print(f"Saved plot: {os.path.join(save_dir, 'attrition_by_dept.png')}")
 
     numeric_df = df.select_dtypes(include=['float64', 'int64'])
     
@@ -32,8 +35,14 @@ def analyze_hr_data(file_path):
     sns.heatmap(numeric_df.corr(), annot=True, cmap='coolwarm', fmt=".2f")
     plt.title('Correlation Matrix of HR Variables')
     plt.tight_layout()
-    plt.savefig('correlation_heatmap.png')
-    print("Saved plot: correlation_heatmap.png")
+    plt.savefig(os.path.join(save_dir, 'correlation_heatmap.png'))
+    print(f"Saved plot: {os.path.join(save_dir, 'correlation_heatmap.png')}")
 
 if __name__ == "__main__":
-    pass
+    import os
+    # Try local folder or parent folder
+    data_path = 'hr_predictive_data.csv'
+    if not os.path.exists(data_path) and os.path.exists('../hr_predictive_data.csv'):
+        data_path = '../hr_predictive_data.csv'
+    analyze_hr_data(data_path)
+
